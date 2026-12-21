@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Seat Selection - Bus Go</title>
+
+    <link rel="stylesheet" href="./seat-selection.css">
+    <script defer src="./seat-selection.js"></script>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+
+        <h1>Bus Go</h1>
+
+        <div class="nav-links">
+            <a href="./home.html">Home</a>
+            <a href="./profile.html">Profile</a>
+
+            <button id="logoutBtn">Logout</button>
+        </div>
+
+    </nav>
+
+
+    <main>
+
+        <!-- Bus Details -->
+
+        <section id="busDetails">
+
+            <div>
+
+                <h3 id="busName"></h3>
+
+                <p id="busType"></p>
+
+            </div>
+
+
+            <h3 id="route"></h3>
+
+
+            <div>
+
+                <p id="time"></p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Seat Selection -->
+
+        <section id="seat-selection">
+
+            <h2>Select Your Seat</h2>
+
+
+            <!-- Seats -->
+
+            <div id="seatContainer"></div>
+
+
+            <!-- Booking Summary -->
+
+            <div id="bookingSummary">
+
+                <p>
+                    Selected Seats:
+                    <span id="seatCount">0</span>
+                </p>
+
+                <p>
+                    Total Price:
+                    <span>
+                        ₹ <span id="totalPrice">0</span>
+                    </span>
+                </p>
+
+
+                <button
+                    type="button"
+                    id="continueButton"
+                >
+                    Continue to Booking
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>

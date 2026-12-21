@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Booking Confirmed - Bus Go</title>
+
+    <link rel="stylesheet" href="./booking-success.css">
+    <script defer src="./booking-success.js"></script>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+
+        <h1>Bus Go</h1>
+
+        <div>
+            <a href="./home.html">Home</a>
+            <a href="./profile.html">Profile</a>
+
+            <button id="logoutBtn">
+                Logout
+            </button>
+        </div>
+
+    </nav>
+
+
+    <!-- Main -->
+
+    <main>
+
+        <!-- Success Message -->
+
+        <section class="success-container">
+
+            <div class="success-icon">
+                ✓
+            </div>
+
+            <h2>Booking Confirmed!</h2>
+
+            <p class="success-message">
+                Your bus ticket has been booked successfully.
+            </p>
+
+
+            <!-- Ticket -->
+
+            <section class="ticket">
+
+                <div class="ticket-header">
+
+                    <h2>Bus Go</h2>
+
+                    <span>CONFIRMED</span>
+
+                </div>
+
+
+                <div class="booking-id">
+
+                    <p>Booking ID</p>
+
+                    <h3 id="bookingId"></h3>
+
+                </div>
+
+
+                <hr>
+
+
+                <!-- Journey Details -->
+
+                <div class="ticket-section">
+
+                    <h3>Journey Details</h3>
+
+                    <div class="ticket-row">
+
+                        <div>
+
+                            <small>Operator</small>
+
+                            <strong id="operator"></strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <small>Bus Type</small>
+
+                            <strong id="busType"></strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="ticket-row">
+
+                        <div>
+
+                            <small>From</small>
+
+                            <strong id="from"></strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <small>To</small>
+
+                            <strong id="to"></strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="ticket-row">
+
+                        <div>
+
+                            <small>Journey Date</small>
+
+                            <strong id="journeyDate"></strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <small>Timing</small>
+
+                            <strong id="timing"></strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <hr>
+
+
+                <!-- Passenger Details -->
+
+                <div class="ticket-section">
+
+                    <h3>Passenger Details</h3>
+
+                    <div id="passengerDetails"></div>
+
+                </div>
+
+
+                <hr>
+
+
+                <!-- Payment -->
+
+                <div class="ticket-section">
+
+                    <h3>Booking Summary</h3>
+
+
+                    <div class="summary-row">
+
+                        <span>Total Seats</span>
+
+                        <strong id="seatCount"></strong>
+
+                    </div>
+
+
+                    <div class="summary-row">
+
+                        <span>Total Amount</span>
+
+                        <strong>
+                            ₹<span id="totalAmount"></span>
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+            </section>
+
+
+            <!-- Buttons -->
+
+            <div class="actions">
+
+                <a href="./home.html">
+                    Book Another Ticket
+                </a>
+
+                <button id="printTicket">
+                    Print Ticket
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>

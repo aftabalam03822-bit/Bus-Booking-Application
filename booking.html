@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Bus Go - Booking</title>
+
+    <link rel="stylesheet" href="./booking.css">
+
+    <script defer src="./booking.js"></script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <h1>Bus Go</h1>
+
+        <div class="nav-links">
+
+            <a href="./home.html">Home</a>
+
+            <a href="./profile.html">Profile</a>
+
+            <button id="logoutBtn">
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- MAIN -->
+
+    <main>
+
+        <h2 class="page-title">
+            Complete Your Booking
+        </h2>
+
+
+        <div class="booking-layout">
+
+
+            <!-- JOURNEY SUMMARY -->
+
+            <section class="booking-card summary-card">
+
+                <h3>Journey Summary</h3>
+
+                <p>
+                    Bus Operator:
+                    <span id="operator"></span>
+                </p>
+
+                <p>
+                    Bus Type:
+                    <span id="busType"></span>
+                </p>
+
+                <p>
+                    Route:
+                    <span id="route"></span>
+                </p>
+
+                <p>
+                    Journey Date:
+                    <span id="journeyDate"></span>
+                </p>
+
+                <p>
+                    Departure / Arrival:
+                    <span id="timing"></span>
+                </p>
+
+                <p>
+                    Selected Seats:
+                    <span id="selectedSeats"></span>
+                </p>
+
+                <p>
+                    Number of Seats:
+                    <span id="seatCount">0</span>
+                </p>
+
+
+                <div class="total">
+
+                    <span>Total Amount</span>
+
+                    <strong>
+                        ₹
+                        <span id="totalPrice">0</span>
+                    </strong>
+
+                </div>
+
+            </section>
+
+
+            <!-- PASSENGER DETAILS -->
+
+            <section class="booking-card passenger-section">
+
+                <h3>Passenger Details</h3>
+
+
+                <form id="bookingForm">
+
+
+                    <!-- Passenger Cards -->
+
+                    <div id="passengerContainer"></div>
+
+
+                    <!-- CONTACT DETAILS -->
+
+                    <h3 class="contact-heading">
+                        Booking Contact Details
+                    </h3>
+
+
+                    <label for="contactName">
+                        Contact Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="contactName"
+                        required
+                    >
+
+
+                    <label for="email">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        required
+                    >
+
+
+                    <label for="phone">
+                        Mobile Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        pattern="[6-9][0-9]{9}"
+                        maxlength="10"
+                        required
+                    >
+
+
+                    <button type="submit">
+                        Confirm Booking
+                    </button>
+
+                </form>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</body>
+
+</html>

@@ -1,0 +1,324 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #222;
+}
+
+
+/* ================= NAVBAR ================= */
+
+nav {
+    background-color: #d84e55;
+    color: white;
+
+    padding: 18px 7%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    font-size: 27px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+
+/* Logout Button */
+
+#logoutBtn {
+    padding: 8px 15px;
+
+    background-color: white;
+    color: #d84e55;
+
+    border: none;
+    border-radius: 6px;
+
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* ================= MAIN ================= */
+
+main {
+    width: 90%;
+    max-width: 1100px;
+
+    margin: 35px auto;
+}
+
+
+/* ================= BUS DETAILS ================= */
+
+#busDetails {
+    background-color: white;
+
+    padding: 25px;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 3px 12px
+        rgba(0, 0, 0, 0.07);
+
+    margin-bottom: 25px;
+}
+
+#busDetails div {
+    margin-bottom: 12px;
+}
+
+#busName {
+    font-size: 23px;
+    color: #d84e55;
+
+    margin-bottom: 8px;
+}
+
+#busType {
+    color: #666;
+}
+
+#route {
+    font-size: 19px;
+
+    margin: 15px 0;
+}
+
+#time {
+    font-size: 14px;
+    color: #555;
+}
+
+
+/* ================= SEAT SELECTION ================= */
+
+#seat-selection {
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 3px 12px
+        rgba(0, 0, 0, 0.07);
+}
+
+#seat-selection h2 {
+    text-align: center;
+
+    margin-bottom: 25px;
+
+    font-size: 25px;
+}
+
+
+/* ================= SEAT CONTAINER ================= */
+
+#seatContainer {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 65px);
+
+    justify-content: center;
+
+    gap: 15px;
+
+    padding: 25px;
+
+    max-width: 420px;
+
+    margin: 0 auto 25px;
+
+    border: 1px solid #ddd;
+    border-radius: 12px;
+
+    background-color: #fafafa;
+}
+
+
+/* ================= SEAT ================= */
+
+.seat {
+    width: 65px;
+    height: 55px;
+
+    border: 1px solid #198754;
+    border-radius: 8px;
+
+    background-color: #e8f5e9;
+
+    color: #198754;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+/* Hover */
+
+.seat:hover:not(:disabled) {
+    background-color: #c8e6c9;
+}
+
+
+/* Selected */
+
+.seat.selected {
+    background-color: #198754;
+    color: white;
+
+    border-color: #198754;
+}
+
+
+/* Booked */
+
+.seat.booked {
+    background-color: #d6d6d6;
+
+    color: #777;
+
+    border-color: #ccc;
+
+    cursor: not-allowed;
+
+    opacity: 0.8;
+}
+
+
+/* ================= BOOKING SUMMARY ================= */
+
+#bookingSummary {
+    max-width: 420px;
+
+    margin: 0 auto;
+
+    padding: 22px;
+
+    background-color: #f8f9fa;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+}
+
+#bookingSummary p {
+    display: flex;
+    justify-content: space-between;
+
+    margin-bottom: 15px;
+
+    font-size: 16px;
+}
+
+#seatCount,
+#totalPrice {
+    font-weight: bold;
+}
+
+#totalPrice {
+    color: #d84e55;
+}
+
+
+/* ================= CONTINUE BUTTON ================= */
+
+#continueButton {
+    width: 100%;
+
+    padding: 14px;
+
+    margin-top: 10px;
+
+    background-color: #d84e55;
+
+    color: white;
+
+    border: none;
+    border-radius: 7px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+#continueButton:hover {
+    background-color: #b93640;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 600px) {
+
+    nav {
+        padding: 16px 5%;
+    }
+
+    nav h1 {
+        font-size: 22px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    main {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    #busDetails,
+    #seat-selection {
+        padding: 20px 14px;
+    }
+
+    #seatContainer {
+        grid-template-columns:
+            repeat(4, minmax(45px, 55px));
+
+        gap: 10px;
+
+        padding: 15px 8px;
+    }
+
+    .seat {
+        width: 100%;
+        height: 48px;
+
+        font-size: 13px;
+    }
+
+}
