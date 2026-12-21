@@ -48,7 +48,7 @@ loginForm.addEventListener("submit", (e) => {
         alert("Login successful!");
 
         // Redirect to home page
-        window.location.href = "./home.html";
+        window.location.href = "./index.html";
 
     } else {
 
