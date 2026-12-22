@@ -7,7 +7,7 @@ if (searchData === null) {
 
     alert("Please provide search details");
 
-    window.location.href = "./home.html";
+    window.location.href = "./index.html";
 
 } else {
 
