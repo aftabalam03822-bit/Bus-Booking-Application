@@ -1,1 +1,42 @@
-
+[
+    {
+        "from": "Bangalore",
+        "to": "Delhi",
+        "operator": "Express Travels",
+        "type": "AC Sleeper",
+        "departure": "08:00 PM",
+        "arrival": "10:00 AM",
+        "price": 1500,
+        "availableSeats": 20
+    },
+    {
+        "from": "Bangalore",
+        "to": "Delhi",
+        "operator": "Royal Travels",
+        "type": "Non AC Sleeper",
+        "departure": "09:00 PM",
+        "arrival": "11:30 AM",
+        "price": 1200,
+        "availableSeats": 15
+    },
+    {
+        "from": "Bangalore",
+        "to": "Mumbai",
+        "operator": "City Travels",
+        "type": "AC Seater",
+        "departure": "07:00 PM",
+        "arrival": "08:00 AM",
+        "price": 1000,
+        "availableSeats": 12
+    },
+    {
+        "from": "Delhi",
+        "to": "Patna",
+        "operator": "National Travels",
+        "type": "AC Sleeper",
+        "departure": "06:00 PM",
+        "arrival": "07:00 AM",
+        "price": 1100,
+        "availableSeats": 18
+    }
+]
