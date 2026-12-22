@@ -178,11 +178,60 @@ if (searchData === null) {
                 // Select bus
                 selectSeatButton.addEventListener("click", () => {
 
-                    // Store selected bus
-                    localStorage.setItem(
-                        "selectedBus",
-                        JSON.stringify(bus)
-                    );
+                   // Create seat data
+let seats = [];
+
+let busType = bus.type.toLowerCase();
+
+if (busType.includes("seater + sleeper")) {
+
+    // 20 seating seats
+    for (let i = 1; i <= 20; i++) {
+        seats.push({
+            number: "S" + i,
+            status: "available"
+        });
+    }
+
+    // 10 sleeper seats
+    for (let i = 1; i <= 10; i++) {
+        seats.push({
+            number: "L" + i,
+            status: "available"
+        });
+    }
+
+} else if (busType.includes("sleeper")) {
+
+    for (let i = 1; i <= 20; i++) {
+        seats.push({
+            number: "L" + i,
+            status: "available"
+        });
+    }
+
+} else {
+
+    for (let i = 1; i <= 40; i++) {
+        seats.push({
+            number: "S" + i,
+            status: "available"
+        });
+    }
+
+}
+
+// Add seats to selected bus
+let selectedBus = {
+    ...bus,
+    seats: seats
+};
+
+// Store selected bus
+localStorage.setItem(
+    "selectedBus",
+    JSON.stringify(selectedBus)
+);
 
 
                     // Go to seat selection page
