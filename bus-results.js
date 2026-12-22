@@ -60,6 +60,8 @@ if (searchData === null) {
 
             // Convert JSON to JavaScript object
             let busesData = await response.json();
+            console.log(busesData);
+            console.log(Array.isArray(busesData));
 
 
             // Filter buses
