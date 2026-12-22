@@ -1,18 +1,20 @@
-{
-    "id": 1,
-    "from": "Bangalore",
-    "to": "Delhi",
-    "operator": "Express Travels",
-    "type": "AC Sleeper",
-    "departure": "08:00 PM",
-    "arrival": "10:00 AM",
-    "price": 1500,
-    "availableSeats": 20,
-    "seats": [
-        {"number": "A1", "status": "available"},
-        {"number": "A2", "status": "available"},
-        {"number": "A3", "status": "booked"},
-        {"number": "A4", "status": "available"},
-        {"number": "A5", "status": "available"}
-    ]
-}
+[
+    {
+        "id": 1,
+        "from": "Bangalore",
+        "to": "Delhi",
+        "operator": "Express Travels",
+        "type": "AC Sleeper",
+        "departure": "08:00 PM",
+        "arrival": "10:00 AM",
+        "price": 1500,
+        "availableSeats": 20,
+        "seats": [
+            {"number": "A1", "status": "available"},
+            {"number": "A2", "status": "available"},
+            {"number": "A3", "status": "booked"},
+            {"number": "A4", "status": "available"},
+            {"number": "A5", "status": "available"}
+        ]
+    }
+]
