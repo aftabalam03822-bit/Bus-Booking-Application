@@ -11,7 +11,7 @@ if (bookingData === null) {
     alert("No booking found");
 
     window.location.href =
-        "./home.html";
+        "./index.html";
 
 } else {
 
