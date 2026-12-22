@@ -49,7 +49,7 @@ if (searchData === null) {
         try {
 
             // Fetch JSON data
-            let response = await fetch("./data/data.json");
+           let response = await fetch("./data.json");
 
 
             // Check response
